@@ -1,0 +1,25 @@
+2026-05-14 22:50:25,348 [INFO] Created veena_config.json with default app paths. Edit this file to customize.
+2026-05-14 22:50:25,508 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\abc\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-14 22:50:25,509 [INFO] Using writeable comtypes cache directory: 'C:\Users\abc\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2026-05-23 15:01:28,910 [INFO] Loaded app config from veena_config.json
+2026-05-23 15:01:29,694 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\abc\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-23 15:01:29,695 [INFO] Using writeable comtypes cache directory: 'C:\Users\abc\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2026-05-23 15:01:48,054 [INFO] Usage stats saved.
+2026-05-23 15:30:20,952 [INFO] Loaded app config from veena_config.json
+2026-05-23 15:30:21,127 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\abc\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-23 15:30:21,127 [INFO] Using writeable comtypes cache directory: 'C:\Users\abc\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2026-05-23 15:30:44,253 [INFO] Usage stats saved.
+2026-05-23 15:30:55,188 [INFO] Loaded app config from veena_config.json
+2026-05-23 15:30:55,378 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\abc\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-23 15:30:55,379 [INFO] Using writeable comtypes cache directory: 'C:\Users\abc\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2026-05-23 15:31:33,940 [INFO] Gesture thread started.
+2026-05-23 15:32:12,867 [INFO] Blink detected (1)
+2026-05-23 15:32:42,398 [INFO] Gesture stop requested.
+2026-05-23 15:32:42,743 [INFO] Gesture thread stopped.
+2026-05-23 15:32:45,056 [INFO] Gesture thread started.
+2026-05-23 15:33:38,617 [INFO] Usage stats saved.
+2026-05-23 15:33:38,632 [INFO] Usage stats saved.
+2026-06-15 13:47:02,835 [INFO] Loaded app config from veena_config.json
+2026-06-15 13:47:02,991 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\abc\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-06-15 13:47:02,991 [INFO] Using writeable comtypes cache directory: 'C:\Users\abc\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2026-06-15 13:47:05,456 [INFO] Usage stats saved.
